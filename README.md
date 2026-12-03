@@ -57,11 +57,7 @@
 ## 🐍 Contribution snake
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/irx-404notfound/irx-404notfound/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/irx-404notfound/irx-404notfound/output/github-snake.svg" />
-    <img alt="Snake eating my contributions" src="https://raw.githubusercontent.com/irx-404notfound/irx-404notfound/output/github-snake.svg" />
-  </picture>
+  <img alt="Snake eating my contributions" src="https://raw.githubusercontent.com/irx-404notfound/irx-404notfound/output/github-snake.svg?v=2" />
 </p>
 
 ---
