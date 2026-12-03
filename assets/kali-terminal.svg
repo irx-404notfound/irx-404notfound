@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="532" viewBox="0 0 800 532" role="img" aria-label="Kali Linux style terminal: whoami Iraia Espinosa, ASIR student passionate about hacking and cybersecurity" xmlns:c2pa="http://c2pa.org/manifest">
+<title>irx@kali: ~</title>
+<style>
+text{font-family:'Fira Code','DejaVu Sans Mono','Menlo','Consolas','Courier New',monospace;font-size:15px}
+.p1{opacity:0;animation:p1 18.0s linear infinite}
+.c2{fill-opacity:0;animation:c2 18.0s linear infinite}
+.c3{fill-opacity:0;animation:c3 18.0s linear infinite}
+.c4{fill-opacity:0;animation:c4 18.0s linear infinite}
+.c5{fill-opacity:0;animation:c5 18.0s linear infinite}
+.c6{fill-opacity:0;animation:c6 18.0s linear infinite}
+.c7{fill-opacity:0;animation:c7 18.0s linear infinite}
+.o8{opacity:0;animation:o8 18.0s linear infinite}
+.p9{opacity:0;animation:p9 18.0s linear infinite}
+.c10{fill-opacity:0;animation:c10 18.0s linear infinite}
+.c11{fill-opacity:0;animation:c11 18.0s linear infinite}
+.c12{fill-opacity:0;animation:c12 18.0s linear infinite}
+.c13{fill-opacity:0;animation:c13 18.0s linear infinite}
+.c14{fill-opacity:0;animation:c14 18.0s linear infinite}
+.c15{fill-opacity:0;animation:c15 18.0s linear infinite}
+.c16{fill-opacity:0;animation:c16 18.0s linear infinite}
+.c17{fill-opacity:0;animation:c17 18.0s linear infinite}
+.c18{fill-opacity:0;animation:c18 18.0s linear infinite}
+.c19{fill-opacity:0;animation:c19 18.0s linear infinite}
+.c20{fill-opacity:0;animation:c20 18.0s linear infinite}
+.c21{fill-opacity:0;animation:c21 18.0s linear infinite}
+.c22{fill-opacity:0;animation:c22 18.0s linear infinite}
+.c23{fill-opacity:0;animation:c23 18.0s linear infinite}
+.c24{fill-opacity:0;animation:c24 18.0s linear infinite}
+.c25{fill-opacity:0;animation:c25 18.0s linear infinite}
+.c26{fill-opacity:0;animation:c26 18.0s linear infinite}
+.o27{opacity:0;animation:o27 18.0s linear infinite}
+.p28{opacity:0;animation:p28 18.0s linear infinite}
+.c29{fill-opacity:0;animation:c29 18.0s linear infinite}
+.c30{fill-opacity:0;animation:c30 18.0s linear infinite}
+.c31{fill-opacity:0;animation:c31 18.0s linear infinite}
+.c32{fill-opacity:0;animation:c32 18.0s linear infinite}
+.c33{fill-opacity:0;animation:c33 18.0s linear infinite}
+.c34{fill-opacity:0;animation:c34 18.0s linear infinite}
+.c35{fill-opacity:0;animation:c35 18.0s linear infinite}
+.c36{fill-opacity:0;animation:c36 18.0s linear infinite}
+.c37{fill-opacity:0;animation:c37 18.0s linear infinite}
+.c38{fill-opacity:0;animation:c38 18.0s linear infinite}
+.c39{fill-opacity:0;animation:c39 18.0s linear infinite}
+.c40{fill-opacity:0;animation:c40 18.0s linear infinite}
+.c41{fill-opacity:0;animation:c41 18.0s linear infinite}
+.c42{fill-opacity:0;animation:c42 18.0s linear infinite}
+.o43{opacity:0;animation:o43 18.0s linear infinite}
+.p44{opacity:0;animation:p44 18.0s linear infinite}
+.c45{fill-opacity:0;animation:c45 18.0s linear infinite}
+.c46{fill-opacity:0;animation:c46 18.0s linear infinite}
+.c47{fill-opacity:0;animation:c47 18.0s linear infinite}
+.c48{fill-opacity:0;animation:c48 18.0s linear infinite}
+.c49{fill-opacity:0;animation:c49 18.0s linear infinite}
+.c50{fill-opacity:0;animation:c50 18.0s linear infinite}
+.c51{fill-opacity:0;animation:c51 18.0s linear infinite}
+.c52{fill-opacity:0;animation:c52 18.0s linear infinite}
+.c53{fill-opacity:0;animation:c53 18.0s linear infinite}
+.c54{fill-opacity:0;animation:c54 18.0s linear infinite}
+.c55{fill-opacity:0;animation:c55 18.0s linear infinite}
+.c56{fill-opacity:0;animation:c56 18.0s linear infinite}
+.c57{fill-opacity:0;animation:c57 18.0s linear infinite}
+.c58{fill-opacity:0;animation:c58 18.0s linear infinite}
+.c59{fill-opacity:0;animation:c59 18.0s linear infinite}
+.c60{fill-opacity:0;animation:c60 18.0s linear infinite}
+.c61{fill-opacity:0;animation:c61 18.0s linear infinite}
+.c62{fill-opacity:0;animation:c62 18.0s linear infinite}
+.c63{fill-opacity:0;animation:c63 18.0s linear infinite}
+.c64{fill-opacity:0;animation:c64 18.0s linear infinite}
+.c65{fill-opacity:0;animation:c65 18.0s linear infinite}
+.c66{fill-opacity:0;animation:c66 18.0s linear infinite}
+.c67{fill-opacity:0;animation:c67 18.0s linear infinite}
+.o68{opacity:0;animation:o68 18.0s linear infinite}
+.o69{opacity:0;animation:o69 18.0s linear infinite}
+.p70{opacity:0;animation:p70 18.0s linear infinite}
+.cur{opacity:0;animation:cur 18.0s linear infinite}
+.blink{animation:bl 1s step-end infinite}
+@keyframes p1{0%,2.222%{opacity:0}2.232%,96.0%{opacity:1}100%{opacity:0}}
+@keyframes c2{0%,5.0%{fill-opacity:0}5.01%,96.0%{fill-opacity:1}100%{fill-opacity:0}}
+@keyframes c3{0%,5.556%{fill-opacity:0}5.566%,96.0%{fill-opacity:1}100%{fill-opacity:0}}
+@keyframes c4{0%,6.111%{fill-opacity:0}6.121%,96.0%{fill-opacity:1}100%{fill-opacity:0}}
+@keyframes c5{0%,6.667%{fill-opacity:0}6.677%,96.0%{fill-opacity:1}100%{fill-opacity:0}}
+@keyframes c6{0%,7.222%{fill-opacity:0}7.232%,96.0%{fill-opacity:1}100%{fill-opacity:0}}
+@keyframes c7{0%,7.778%{fill-opacity:0}7.788%,96.0%{fill-opacity:1}100%{fill-opacity:0}}
+@keyframes o8{0%,9.444%{opacity:0}9.454%,96.0%{opacity:1}100%{opacity:0}}
+@keyframes p9{0%,12.778%{opacity:0}12.788%,96.0%{opacity:1}100%{opacity:0}}
+@keyframes c10{0%,15.556%{fill-opacity:0}15.566%,96.0%{fill-opacity:1}100%{fill-opacity:0}}
+@keyframes c11{0%,15.915%{fill-opacity:0}15.925%,96.0%{fill-opacity:1}100%{fill-opacity:0}}
+@keyframes c12{0%,16.275%{fill-opacity:0}16.285%,96.0%{fill-opacity:1}100%{fill-opacity:0}}
+@keyframes c13{0%,16.634%{fill-opacity:0}16.644%,96.0%{fill-opacity:1}100%{fill-opacity:0}}
+@keyframes c14{0%,16.993%{fill-opacity:0}17.003%,96.0%{fill-opacity:1}100%{fill-opacity:0}}
+@keyframes c15{0%,17.353%{fill-opacity:0}17.363%,96.0%{fill-opacity:1}100%{fill-opacity:0}}
+@keyframes c16{0%,17.712%{fill-opacity:0}17.722%,96.0%{fill-opacity:1}100%{fill-opacity:0}}
+@keyframes c17{0%,18.072%{fill-opacity:0}18.082%,96.0%{fill-opacity:1}100%{fill-opacity:0}}
+@keyframes c18{0%,18.431%{fill-opacity:0}18.441%,96.0%{fill-opacity:1}100%{fill-opacity:0}}
+@keyframes c19{0%,18.791%{fill-opacity:0}18.801%,96.0%{fill-opacity:1}100%{fill-opacity:0}}
+@keyframes c20{0%,19.15%{fill-opacity:0}19.16%,96.0%{fill-opacity:1}100%{fill-opacity:0}}
+@keyframes c21{0%,19.51%{fill-opacity:0}19.52%,96.0%{fill-opacity:1}100%{fill-opacity:0}}
+@keyframes c22{0%,19.869%{fill-opacity:0}19.879%,96.0%{fill-opacity:1}100%{fill-opacity:0}}
+@keyframes c23{0%,20.229%{fill-opacity:0}20.239%,96.0%{fill-opacity:1}100%{fill-opacity:0}}
+@keyframes c24{0%,20.588%{fill-opacity:0}20.598%,96.0%{fill-opacity:1}100%{fill-opacity:0}}
+@keyframes c25{0%,20.948%{fill-opacity:0}20.958%,96.0%{fill-opacity:1}100%{fill-opacity:0}}
+@keyframes c26{0%,21.307%{fill-opacity:0}21.317%,96.0%{fill-opacity:1}100%{fill-opacity:0}}
+@keyframes o27{0%,22.778%{opacity:0}22.788%,96.0%{opacity:1}100%{opacity:0}}
+@keyframes p28{0%,26.111%{opacity:0}26.121%,96.0%{opacity:1}100%{opacity:0}}
+@keyframes c29{0%,28.889%{fill-opacity:0}28.899%,96.0%{fill-opacity:1}100%{fill-opacity:0}}
+@keyframes c30{0%,29.246%{fill-opacity:0}29.256%,96.0%{fill-opacity:1}100%{fill-opacity:0}}
+@keyframes c31{0%,29.603%{fill-opacity:0}29.613%,96.0%{fill-opacity:1}100%{fill-opacity:0}}
+@keyframes c32{0%,29.96%{fill-opacity:0}29.97%,96.0%{fill-opacity:1}100%{fill-opacity:0}}
+@keyframes c33{0%,30.317%{fill-opacity:0}30.327%,96.0%{fill-opacity:1}100%{fill-opacity:0}}
+@keyframes c34{0%,30.675%{fill-opacity:0}30.685%,96.0%{fill-opacity:1}100%{fill-opacity:0}}
+@keyframes c35{0%,31.032%{fill-opacity:0}31.042%,96.0%{fill-opacity:1}100%{fill-opacity:0}}
+@keyframes c36{0%,31.389%{fill-opacity:0}31.399%,96.0%{fill-opacity:1}100%{fill-opacity:0}}
+@keyframes c37{0%,31.746%{fill-opacity:0}31.756%,96.0%{fill-opacity:1}100%{fill-opacity:0}}
+@keyframes c38{0%,32.103%{fill-opacity:0}32.113%,96.0%{fill-opacity:1}100%{fill-opacity:0}}
+@keyframes c39{0%,32.46%{fill-opacity:0}32.47%,96.0%{fill-opacity:1}100%{fill-opacity:0}}
+@keyframes c40{0%,32.817%{fill-opacity:0}32.827%,96.0%{fill-opacity:1}100%{fill-opacity:0}}
+@keyframes c41{0%,33.175%{fill-opacity:0}33.185%,96.0%{fill-opacity:1}100%{fill-opacity:0}}
+@keyframes c42{0%,33.532%{fill-opacity:0}33.542%,96.0%{fill-opacity:1}100%{fill-opacity:0}}
+@keyframes o43{0%,35.0%{opacity:0}35.01%,96.0%{opacity:1}100%{opacity:0}}
+@keyframes p44{0%,38.333%{opacity:0}38.343%,96.0%{opacity:1}100%{opacity:0}}
+@keyframes c45{0%,41.111%{fill-opacity:0}41.121%,96.0%{fill-opacity:1}100%{fill-opacity:0}}
+@keyframes c46{0%,41.449%{fill-opacity:0}41.459%,96.0%{fill-opacity:1}100%{fill-opacity:0}}
+@keyframes c47{0%,41.787%{fill-opacity:0}41.797%,96.0%{fill-opacity:1}100%{fill-opacity:0}}
+@keyframes c48{0%,42.126%{fill-opacity:0}42.136%,96.0%{fill-opacity:1}100%{fill-opacity:0}}
+@keyframes c49{0%,42.464%{fill-opacity:0}42.474%,96.0%{fill-opacity:1}100%{fill-opacity:0}}
+@keyframes c50{0%,42.802%{fill-opacity:0}42.812%,96.0%{fill-opacity:1}100%{fill-opacity:0}}
+@keyframes c51{0%,43.14%{fill-opacity:0}43.15%,96.0%{fill-opacity:1}100%{fill-opacity:0}}
+@keyframes c52{0%,43.478%{fill-opacity:0}43.488%,96.0%{fill-opacity:1}100%{fill-opacity:0}}
+@keyframes c53{0%,43.816%{fill-opacity:0}43.826%,96.0%{fill-opacity:1}100%{fill-opacity:0}}
+@keyframes c54{0%,44.155%{fill-opacity:0}44.165%,96.0%{fill-opacity:1}100%{fill-opacity:0}}
+@keyframes c55{0%,44.493%{fill-opacity:0}44.503%,96.0%{fill-opacity:1}100%{fill-opacity:0}}
+@keyframes c56{0%,44.831%{fill-opacity:0}44.841%,96.0%{fill-opacity:1}100%{fill-opacity:0}}
+@keyframes c57{0%,45.169%{fill-opacity:0}45.179%,96.0%{fill-opacity:1}100%{fill-opacity:0}}
+@keyframes c58{0%,45.507%{fill-opacity:0}45.517%,96.0%{fill-opacity:1}100%{fill-opacity:0}}
+@keyframes c59{0%,45.845%{fill-opacity:0}45.855%,96.0%{fill-opacity:1}100%{fill-opacity:0}}
+@keyframes c60{0%,46.184%{fill-opacity:0}46.194%,96.0%{fill-opacity:1}100%{fill-opacity:0}}
+@keyframes c61{0%,46.522%{fill-opacity:0}46.532%,96.0%{fill-opacity:1}100%{fill-opacity:0}}
+@keyframes c62{0%,46.86%{fill-opacity:0}46.87%,96.0%{fill-opacity:1}100%{fill-opacity:0}}
+@keyframes c63{0%,47.198%{fill-opacity:0}47.208%,96.0%{fill-opacity:1}100%{fill-opacity:0}}
+@keyframes c64{0%,47.536%{fill-opacity:0}47.546%,96.0%{fill-opacity:1}100%{fill-opacity:0}}
+@keyframes c65{0%,47.874%{fill-opacity:0}47.884%,96.0%{fill-opacity:1}100%{fill-opacity:0}}
+@keyframes c66{0%,48.213%{fill-opacity:0}48.223%,96.0%{fill-opacity:1}100%{fill-opacity:0}}
+@keyframes c67{0%,48.551%{fill-opacity:0}48.561%,96.0%{fill-opacity:1}100%{fill-opacity:0}}
+@keyframes o68{0%,50.0%{opacity:0}50.01%,96.0%{opacity:1}100%{opacity:0}}
+@keyframes o69{0%,51.667%{opacity:0}51.677%,96.0%{opacity:1}100%{opacity:0}}
+@keyframes p70{0%,55.556%{opacity:0}55.566%,96.0%{opacity:1}100%{opacity:0}}
+@keyframes cur{0%,57.778%{opacity:0}57.788%,96.0%{opacity:1}100%{opacity:0}}
+@keyframes bl{0%,50%{opacity:1}50.01%,100%{opacity:0}}
+</style>
+<rect width="800" height="532" rx="12" fill="#12131c"/>
+<path d="M0 12a12 12 0 0 1 12-12h776a12 12 0 0 1 12 12v24H0z" fill="#262838"/>
+<circle cx="24" cy="18" r="6" fill="#ff5f56"/><circle cx="46" cy="18" r="6" fill="#ffbd2e"/><circle cx="68" cy="18" r="6" fill="#a855f7"/>
+<text x="400.0" y="23" text-anchor="middle" fill="#9aa0b4" style="font-size:13px">irx@kali: ~</text>
+<rect x="0.5" y="0.5" width="799" height="531" rx="12" fill="none" stroke="#3a3d55"/>
+<g class="p1"><text x="28" y="70" xml:space="preserve"><tspan fill="#4e7bd6">┌──(</tspan><tspan fill="#7aa7ff" font-weight="bold">irx㉿kali</tspan><tspan fill="#4e7bd6">)-[</tspan><tspan fill="#f2f2f2" font-weight="bold">~</tspan><tspan fill="#4e7bd6">]</tspan></text><text x="28" y="94" xml:space="preserve"><tspan fill="#4e7bd6">└─</tspan><tspan fill="#7aa7ff" font-weight="bold">$</tspan></text></g>
+<text x="64" y="94" xml:space="preserve" fill="#f2f2f2"><tspan class="c2" fill-opacity="1">w</tspan><tspan class="c3" fill-opacity="1">h</tspan><tspan class="c4" fill-opacity="1">o</tspan><tspan class="c5" fill-opacity="1">a</tspan><tspan class="c6" fill-opacity="1">m</tspan><tspan class="c7" fill-opacity="1">i</tspan></text>
+<g class="o8"><text x="28" y="118" xml:space="preserve"><tspan fill="#b8bcc8">Iraia Espinosa · ASIR student</tspan></text></g>
+<g class="p9"><text x="28" y="166" xml:space="preserve"><tspan fill="#4e7bd6">┌──(</tspan><tspan fill="#7aa7ff" font-weight="bold">irx㉿kali</tspan><tspan fill="#4e7bd6">)-[</tspan><tspan fill="#f2f2f2" font-weight="bold">~</tspan><tspan fill="#4e7bd6">]</tspan></text><text x="28" y="190" xml:space="preserve"><tspan fill="#4e7bd6">└─</tspan><tspan fill="#7aa7ff" font-weight="bold">$</tspan></text></g>
+<text x="64" y="190" xml:space="preserve" fill="#f2f2f2"><tspan class="c10" fill-opacity="1">c</tspan><tspan class="c11" fill-opacity="1">a</tspan><tspan class="c12" fill-opacity="1">t</tspan><tspan class="c13" fill-opacity="1"> </tspan><tspan class="c14" fill-opacity="1">i</tspan><tspan class="c15" fill-opacity="1">n</tspan><tspan class="c16" fill-opacity="1">t</tspan><tspan class="c17" fill-opacity="1">e</tspan><tspan class="c18" fill-opacity="1">r</tspan><tspan class="c19" fill-opacity="1">e</tspan><tspan class="c20" fill-opacity="1">s</tspan><tspan class="c21" fill-opacity="1">t</tspan><tspan class="c22" fill-opacity="1">s</tspan><tspan class="c23" fill-opacity="1">.</tspan><tspan class="c24" fill-opacity="1">t</tspan><tspan class="c25" fill-opacity="1">x</tspan><tspan class="c26" fill-opacity="1">t</tspan></text>
+<g class="o27"><text x="28" y="214" xml:space="preserve"><tspan fill="#b8bcc8">hacking · cybersecurity · linux · systems &amp; networks</tspan></text></g>
+<g class="p28"><text x="28" y="262" xml:space="preserve"><tspan fill="#4e7bd6">┌──(</tspan><tspan fill="#7aa7ff" font-weight="bold">irx㉿kali</tspan><tspan fill="#4e7bd6">)-[</tspan><tspan fill="#f2f2f2" font-weight="bold">~</tspan><tspan fill="#4e7bd6">]</tspan></text><text x="28" y="286" xml:space="preserve"><tspan fill="#4e7bd6">└─</tspan><tspan fill="#7aa7ff" font-weight="bold">$</tspan></text></g>
+<text x="64" y="286" xml:space="preserve" fill="#f2f2f2"><tspan class="c29" fill-opacity="1">c</tspan><tspan class="c30" fill-opacity="1">a</tspan><tspan class="c31" fill-opacity="1">t</tspan><tspan class="c32" fill-opacity="1"> </tspan><tspan class="c33" fill-opacity="1">s</tspan><tspan class="c34" fill-opacity="1">t</tspan><tspan class="c35" fill-opacity="1">a</tspan><tspan class="c36" fill-opacity="1">t</tspan><tspan class="c37" fill-opacity="1">u</tspan><tspan class="c38" fill-opacity="1">s</tspan><tspan class="c39" fill-opacity="1">.</tspan><tspan class="c40" fill-opacity="1">t</tspan><tspan class="c41" fill-opacity="1">x</tspan><tspan class="c42" fill-opacity="1">t</tspan></text>
+<g class="o43"><text x="28" y="310" xml:space="preserve"><tspan fill="#b8bcc8">learning, breaking things (ethically) and fixing them</tspan></text></g>
+<g class="p44"><text x="28" y="358" xml:space="preserve"><tspan fill="#4e7bd6">┌──(</tspan><tspan fill="#7aa7ff" font-weight="bold">irx㉿kali</tspan><tspan fill="#4e7bd6">)-[</tspan><tspan fill="#f2f2f2" font-weight="bold">~</tspan><tspan fill="#4e7bd6">]</tspan></text><text x="28" y="382" xml:space="preserve"><tspan fill="#4e7bd6">└─</tspan><tspan fill="#7aa7ff" font-weight="bold">$</tspan></text></g>
+<text x="64" y="382" xml:space="preserve" fill="#f2f2f2"><tspan class="c45" fill-opacity="1">s</tspan><tspan class="c46" fill-opacity="1">u</tspan><tspan class="c47" fill-opacity="1">d</tspan><tspan class="c48" fill-opacity="1">o</tspan><tspan class="c49" fill-opacity="1"> </tspan><tspan class="c50" fill-opacity="1">a</tspan><tspan class="c51" fill-opacity="1">p</tspan><tspan class="c52" fill-opacity="1">t</tspan><tspan class="c53" fill-opacity="1"> </tspan><tspan class="c54" fill-opacity="1">i</tspan><tspan class="c55" fill-opacity="1">n</tspan><tspan class="c56" fill-opacity="1">s</tspan><tspan class="c57" fill-opacity="1">t</tspan><tspan class="c58" fill-opacity="1">a</tspan><tspan class="c59" fill-opacity="1">l</tspan><tspan class="c60" fill-opacity="1">l</tspan><tspan class="c61" fill-opacity="1"> </tspan><tspan class="c62" fill-opacity="1">s</tspan><tspan class="c63" fill-opacity="1">k</tspan><tspan class="c64" fill-opacity="1">i</tspan><tspan class="c65" fill-opacity="1">l</tspan><tspan class="c66" fill-opacity="1">l</tspan><tspan class="c67" fill-opacity="1">s</tspan></text>
+<g class="o68"><text x="28" y="406" xml:space="preserve"><tspan fill="#b8bcc8">skills is already the newest version (∞).</tspan></text></g>
+<g class="o69"><text x="28" y="430" xml:space="preserve"><tspan fill="#b8bcc8">0 upgraded, 0 newly installed, </tspan><tspan fill="#ff5f56">404 not found</tspan><tspan fill="#b8bcc8">.</tspan></text></g>
+<g class="p70"><text x="28" y="478" xml:space="preserve"><tspan fill="#4e7bd6">┌──(</tspan><tspan fill="#7aa7ff" font-weight="bold">irx㉿kali</tspan><tspan fill="#4e7bd6">)-[</tspan><tspan fill="#f2f2f2" font-weight="bold">~</tspan><tspan fill="#4e7bd6">]</tspan></text><text x="28" y="502" xml:space="preserve"><tspan fill="#4e7bd6">└─</tspan><tspan fill="#7aa7ff" font-weight="bold">$</tspan></text></g>
+<g class="cur"><rect class="blink" x="64" y="488" width="9" height="18" fill="#f2f2f2"/></g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTphNzFlOTFjNi04OTY3LTRkMmUtYWVlYS02NDg0Y2ExZWI5OTEAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaCq5A1LrMrGf41IJAxd+fIUAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDoyZmNlNzdlZC1hMTg4LTQ3NDYtYTk0Yy0zNGY1YzgzNWI0NjdscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNog3Xf+hj7qDtSs0EEQTkN6wAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg+/pn9Hd/QRa1BE2Tv83wz9GR6lGl6u2tzSR/mwgr9nukZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaDtEg/+OjTywjAiUEsSZVgUAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIN4DjYWbOxgACM1tfRy5DvqIo7KT3/huPqRYcxTRAWqLZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GUMsZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmE3MWU5MWM2LTg5NjctNGQyZS1hZWVhLTY0ODRjYTFlYjk5MS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmM5ZjQ5Y2RkLTY4NmEtNDNhMC04NjM3LWZjZTBlY2E0NTU5MHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCD7+mf0d39BFrUETZO/zfDP0ZHqUaXq7a3NJH+bCCv2e6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggLwLP+aijR+H+Nilj50KQxx/0r/NXHhs9ZRBKqyZaC6yiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgglVcCZHSR4kOGTuqHFLLiWTw3a86EtZ4lFh28XAIDZ0l0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQKl9hDxPlDZ7Ab7GfUiF28fBIuB3s83zhzzZqD/12tao7GnL4Xjq/kvHxo3duq9YSE3jvykfnaX+ca5vc+5/d0Y=</c2pa:manifest></metadata></svg>
