@@ -13,16 +13,9 @@
 
 ## 👾 About me
 
-```text
-$ whoami
-> Iraia Espinosa · ASIR student
-
-$ cat interests.txt
-> hacking, cybersecurity, Linux, systems & networks
-
-$ status
-> learning, breaking things (ethically) and fixing them
-```
+<p align="center">
+  <img src="assets/kali-terminal.svg" alt="Kali Linux terminal: Iraia Espinosa, ASIR student, hacking and cybersecurity" width="100%" />
+</p>
 
 - 🎓 Student of **ASIR** (Administración de Sistemas Informáticos en Red)
 - 🔐 Passionate about **hacking and cybersecurity**
