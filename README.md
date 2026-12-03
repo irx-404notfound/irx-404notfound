@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Iraia 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pduration=2000&color=A855F7&center=true&vCenter=true&width=560&lines=404+%7C+Boring+code+not+found;ASIR+student+%F0%9F%8E%93;Passionate+about+hacking+%26+cybersecurity+%F0%9F%94%90;Learning+something+new+every+day" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pduration=2000&color=A855F7&center=true&vCenter=true&width=750&height=50&lines=404+%7C+Boring+code+not+found;ASIR+student+%F0%9F%8E%93;Passionate+about+hacking+%26+cybersecurity+%F0%9F%94%90;Learning+something+new+every+day" alt="Typing SVG" />
 </p>
 
 <p align="center">
